@@ -540,15 +540,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@miletorix/vitepress-image-group@npm:^1.1.5":
-  version: 1.1.5
-  resolution: "@miletorix/vitepress-image-group@npm:1.1.5"
-  peerDependencies:
-    vue: ^3.0.0
-  checksum: 10c0/1be0e7f91ffaf04379dcdb18b6b985f35da330a019580684a63d81a7d7e3957b30d1fe0c460746fe48f7460aeaac1c1d877557269276534da48d91fd94016f7f
-  languageName: node
-  linkType: hard
-
 "@nolebase/markdown-it-unlazy-img@npm:^2.21.1":
   version: 2.21.1
   resolution: "@nolebase/markdown-it-unlazy-img@npm:2.21.1"
@@ -1620,7 +1611,6 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "asumoranda@workspace:."
   dependencies:
-    "@miletorix/vitepress-image-group": "npm:^1.1.5"
     "@nolebase/markdown-it-unlazy-img": "npm:^2.21.1"
     "@nolebase/vitepress-plugin-enhanced-mark": "npm:^2.21.1"
     "@nolebase/vitepress-plugin-highlight-targeted-heading": "npm:^2.21.1"

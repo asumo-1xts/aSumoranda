@@ -11,10 +11,8 @@ import imageViewer from 'vitepress-plugin-image-viewer'
 import { NolebaseHighlightTargetedHeading } from '@nolebase/vitepress-plugin-highlight-targeted-heading/client'
 import { NolebaseUnlazyImg } from '@nolebase/vitepress-plugin-thumbnail-hash/client'
 
-// Image group
-import { ImageGroup } from '@miletorix/vitepress-image-group'
-
 // Custom components
+import ImageGroup from '../components/ImageGroup.vue'
 import CustomFeature from '../components/CustomFeature.vue'
 import CustomBadge from '../components/CustomBadge.vue'
 import Custom404 from './404.vue'
@@ -26,8 +24,6 @@ import './colors.css'
 import '@nolebase/vitepress-plugin-highlight-targeted-heading/client/style.css'
 import '@nolebase/vitepress-plugin-thumbnail-hash/client/style.css'
 import '@nolebase/vitepress-plugin-enhanced-mark/client/style.css'
-
-import '@miletorix/vitepress-image-group/style.css'
 
 const analyticsId = 'G-SRVS9XNT7N'
 
