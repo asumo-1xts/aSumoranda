@@ -15,6 +15,7 @@
 
 docs/.vitepress/dist
 docs/.vitepress/cache
+docs/.vitepress/theme/fonts/
 node_modules/
 
 PAT.txt
